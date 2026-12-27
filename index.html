@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#090611">
+<title>Для тебя 🌹</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#090611;color:#fff;font-family:system-ui,-apple-system,Segoe UI,sans-serif}
+body{background:radial-gradient(ellipse at 50% 42%,#28102c 0%,#120b1d 42%,#07060d 100%)}
+canvas{position:absolute;inset:0;width:100%;height:100%}
+.content{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding:32px 22px max(34px,env(safe-area-inset-bottom));pointer-events:none;text-align:center}
+h1{font-family:Georgia,serif;font-weight:400;font-size:clamp(30px,8vw,44px);letter-spacing:.04em;margin:0 0 9px;text-shadow:0 0 24px #ff4f9d77}
+p{font-size:14px;letter-spacing:.12em;color:#e9c9dd;margin:0 0 24px;opacity:.86}
+button{pointer-events:auto;border:1px solid #ff9bc866;color:#fff;background:linear-gradient(135deg,#b72c70aa,#5c236daa);padding:13px 25px;border-radius:999px;font-size:14px;letter-spacing:.05em;box-shadow:0 0 28px #f04b9b33;backdrop-filter:blur(10px)}
+button:active{transform:scale(.97)}
+.hint{font-size:11px;color:#c99ab8;opacity:.65;margin-top:13px;letter-spacing:.08em}
+</style>
+</head>
+<body>
+<canvas id="scene"></canvas>
+<div class="content">
+  <h1>Для тебя</h1>
+  <p>ОДНА РОЗА — ТЫСЯЧА ЧУВСТВ</p>
+  <button id="bloom">Прикоснись к розе ✨</button>
+  <div class="hint">коснись экрана, чтобы увидеть магию</div>
+</div>
+<script src="/static/rose.js"></script>
+</body>
+</html>
